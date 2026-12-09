@@ -29,7 +29,7 @@
  RELIGIOUS_ORDER_ZEAL_TARGET_BASE: "基本目標値：#high $VALUE$#!"
  RELIGIOUS_ORDER_ZEAL_TARGET_TOTAL: "[zeal|e]の目標値：#high $VALUE$#!"
  RELIGIOUS_ORDER_ZEAL_TARGET_CURRENT: "[zeal|e]の現在値：#high $VALUE$#!"
- RELIGIOUS_ORDER_ZEAL_HINT_HEADER: "To further raise the [zeal|e] of [ReligiousOrder.GetNameWithNoTooltip]："
+ RELIGIOUS_ORDER_ZEAL_HINT_HEADER: "[ReligiousOrder.GetNameWithNoTooltip]の[zeal|e]をさらに高めるには："
  RELIGIOUS_ORDER_ZEAL_HINT_SOCIETAL_VALUE: "@hint! 我らの[societal_value|e]を$NAME$へと近づける"
  RELIGIOUS_ORDER_PROJECTION_ZEAL: "[zeal|e]で変動：#high $ZEAL|0$%#!"
  RELIGIOUS_ORDER_CALLING_ZEAL_HEADER: "彼らの[zeal|e]から："

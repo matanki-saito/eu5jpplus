@@ -31,7 +31,7 @@
  succession.5.title.new_ruler_son: "[new_ruler_son.GetNameWithNoTooltip]の即位"
  succession.5.title.new_ruler_regent: "[new_ruler_regent.GetNameWithNoTooltip]が王位を簒奪"
  succession.5.title.no_ruler: "[ROOT.GetCountry.GetNameWithNoTooltip]の継承"
- succession.5.desc.new_ruler_son: "ついに[old_ruler.GetName]の[new_ruler_son.GetDaugtherSon]である[new_ruler_son.GetName]が成人に達し、[ROOT.GetCountry.GetName]の王位に就く資格を得た。その最初の行動として、王位継承を脅かす勢力を排除すると同時に、[ROOT.GetCountry.GetCapital.GetName]への権力の統一を進めていかなければならない。"
+ succession.5.desc.new_ruler_son: "ついに、[old_ruler.GetName] の [new_ruler_son.GetDaughterSon] である [new_ruler_son.GetName] が成人を迎え、[ROOT.GetCountry.GetName] の王位に就く資格を得た。[new_ruler_son.GetHerHis] の最初の務めとして、[new_ruler_son.GetHerHis] 陛下が [ROOT.GetCountry.GetCapital.GetName] における権力を固める間、[new_ruler_son.GetHerHis] の王位継承を脅かす者たちは排除されることとなる。"
  succession.5.desc.new_ruler_regent: "$succession.4.desc.default$\n\nそれは[new_ruler_regent.GetDynasty.GetName]王朝の[new_ruler_regent.GetName]であり、[ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')]のなかで最も影響力のある強力な存在として、不満を抱く派閥を抑制し、国の混乱を回避するために即位したのだ。"
  succession.5.desc.no_ruler: "$succession.4.desc.default$"
  succession.5.a: "[new_ruler_son.GetDynasty.GetNameWithNoTooltip]は勝利するのだ！"
@@ -65,3 +65,4 @@
  joint_ruling.101.a: "無意味な流血は避けよう。"
  joint_ruling.101.b: "好きにさせよう。我々は準備ができている。"
  joint_ruling.101.c: "[ROOT.GetCountry.GetGovernment.GetRulerTitle]は、たとえ親族であろうと、平和を脅かす者を容赦しない。彼を捕らえよ。"
+ succession.1.desc.c_single: "$succession_desc_key$\n\nしかし運命の波のいたずらか、[old_ruler.GetName] に残された唯一の息子は未成年であり、統治者としての器にはない"

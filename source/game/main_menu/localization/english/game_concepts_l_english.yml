@@ -2241,6 +2241,9 @@
  game_concept_supply_limit: "Supply Limit"
  game_concept_supply_limit_desc: "This is the maximum [unit_weight|e] that a [location|e] can supply without causing additional [food_consumption|e] to the [army|e]."
  
+ game_concept_supply_weight: "Unit Weight"
+ game_concept_supply_weight_desc: "$game_concept_unit_weight_desc$"
+
  game_concept_unit_weight: "Unit Weight"
  game_concept_unit_weight_desc: "This is an accumulated value that depends on the current [strength|e] of the [regiment|e] and which [unit_type|e] it is.\nThis is compared directly to the [supply_limit|e] in the current [location|e] when calculating [attrition|e]."
  

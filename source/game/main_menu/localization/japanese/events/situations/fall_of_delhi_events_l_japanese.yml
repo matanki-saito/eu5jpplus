@@ -111,4 +111,5 @@
  delhi_situation.22.a: "彼らの要求に応じるほかはない。"
  delhi_situation.22.b: "彼らの支持者たちに金を渡せ。"
  delhi_situation.22.c: "やつらに構う必要などない。"
+ delhi_situation.22.d: "反乱はもはや我々を脅かさない。"
  every_supporting_pop_gains_25_satisfaction: "[target_rebel.GetNameWithNoTooltip]に従うすべての[pop|e]の[pop_satisfaction|e]が[ShowNamedValue('pop_satisfaction_extreme_bonus')|+=2%]増加する。これにより、[modifier|e]「[ShowModifierTypeName('pop_leave_rebels_threshold')]」に応じて、[rebellion|e]の効率的な終焉につながる"

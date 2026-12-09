@@ -23,7 +23,7 @@
  of_noble_bearing_desc: "The proud lineage of our nobles, standing far taller on two legs than the rulers of any other nation on Earth, should be evident to all!"
  national_assemblies: "National Assemblies"
  national_assemblies_desc: "An assembly composed of representatives of the entire nation. Depending on the type of government, it may have all the powers of government, or only legislative ones."
- prussian_monarchy: "[GetCountry('PRU').GetAdjectiveWithNoTooltip] Monarchy"
+ prussian_monarchy: "$prussian$ Monarchy"
  prussian_monarchy_desc: "A form of government under a monarch, which puts great focus on administrative efficiency — especially in military matters, if the situation calls for it."
  unlock_militarize_country_cabinet_action_tt: "Grants Access to the [ShowCabinetActionName('militarize_country')] [cabinet_action|e]"
  the_court_of_wards_and_liveries: "The Court of Wards and Liveries"

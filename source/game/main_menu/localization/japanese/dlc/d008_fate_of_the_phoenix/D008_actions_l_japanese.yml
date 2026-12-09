@@ -75,3 +75,4 @@
  grant_a_triumph_desc: "戦功は称えられるべきである。有能な将は、壮麗な凱旋行列で勝利者として民衆の前に立たねばならない。"
  grant_a_triumph_tt: "わが国が過去5年以内に戦争に勝利している。"
  grant_a_triumph_triumphant_bonus_tt: "選択された[character|e]は、[ShowTraitName('triumphant')]の特性を獲得する。"
+ icon_loan_pending_tt: "自国の [works_of_art|e] を貸し出す申し出がすでに返答待ちになっていないこと"

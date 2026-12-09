@@ -23,7 +23,7 @@
  of_noble_bearing_desc: "我々の誇り高き貴族の血統が、世界中のどの国の支配者よりも優れていることを知らしめるべきだ！"
  national_assemblies: "国民会議"
  national_assemblies_desc: "全国民の代表者により構成される議会。政府の種類に応じて、政府の全権限を有する場合もあれば、立法権限のみを有する場合もある。"
- prussian_monarchy: "[GetCountry('PRU').GetAdjectiveWithNoTooltip]君主制"
+ prussian_monarchy: "$prussian$ の君主国"
  prussian_monarchy_desc: "君主を頂点とする政体であり、行政の効率性を重視する。また、特に情勢がそれを求めるときには、軍事面での効率性に大きな重点を置く。"
  unlock_militarize_country_cabinet_action_tt: "[cabinet_action|e]「[ShowCabinetActionName('militarize_country')]」が利用可能になる"
  the_court_of_wards_and_liveries: "後見および相続権裁判所"

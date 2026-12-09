@@ -100,7 +100,7 @@
  # ── Event 12: Malindi ────────────────────────────────────────────────────────
  cape_route_to_india_events.12.title: "友好的な[target_ruler_country.Custom('GetRulerOrRegentTitle')|U]"
  cape_route_to_india_events.12.desc: "[ShowLocationName('malindi')]のすべてが、以前とは変わってしまった。白と緑の絹服を身にまとった[target_ruler_country.Custom('GetRulerOrRegentTitle')]の[target_ruler.GetName]が港へと下りてくる。[ROOT.GetCountry.GetAdjective]の誰もが聞いたことのない音楽を奏でる楽師たちを引き連れている。[target_ruler.GetNameWithNoTooltip]は南部の使者から艦隊について知らせを受けており、到着を待ち望んでいたようだ。\n\n[target_ruler.GetNameWithNoTooltip]は、象牙を凌ぐ価値の贈り物を用意していた。その召し抱えには、カリカットへ12度も航海した男がいるという。ここからマラバール沿岸までのあらゆる海流、礁、風向きの変化を知り尽くす男だ。南西モンスーンが艦隊を3週間で[ShowContinentName('indian_ocean_continent')]の向こうへと運ぶか、はたまた24時間以内に沈めてしまうか、見極められるそうだ。[target_ruler.GetNameWithNoTooltip]が説明するには、その水先案内人の名をヨーロッパの言語で表現するのは難しいらしい。しかし、その知識を伝えることは可能で、その知識の対価として友情を求めてきた。"
- cape_route_to_india_events.12.a: "[target_ruler.GetNameWithNoTooltip]の水先案内人と友情を喜んで受け入れよう。"
+ cape_route_to_india_events.12.a: "[court_host.GetNameWithNoTooltip] の水先案内人と、[court_host.GetHerHis] 友情を喜んで受け入れる。"
  cape_route_to_india_events.12.b: "[target_ruler_country.Custom('GetRulerOrRegentTitle')]贈り物、駐在、そして庇護を与えよう。"
  cape_route_to_india_events.12.c: "横断に臨む前に祈ろう。[ROOT.GetCountry.GetReligion.GetGodName|U]が我々をここまで導いてくださった。"
  cape_route_to_india_events.12.e: "偉大なる横断に臨む前に、サン・ジョルジェのパドランを建てよう。"

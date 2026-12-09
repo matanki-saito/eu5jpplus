@@ -24,7 +24,7 @@
  iberian_culture.6.title: "熟練のムデハル芸術家"
  iberian_culture.6.desc: "[target_character.GetName]という優れた[ShowReligionGroupAdjective('muslim')]の芸術家が、[ROOT.GetCountry.GetFlavorRank]全土で名声を高めているとの報告が届いた。[ROOT.GetCountry.GetGovernment.GetCourtTitle]の者たちは、[target_character.GetHimHer]をわが国に招いて仕えさせることを提案しているが、[ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')]の中には、ムデハルにそのような栄誉を与えることに反対する者も多い。"
  iberian_culture.6.a: "才能は信仰によって決まるものではない。"
- iberian_culture.6.b: "そのような栄誉は[ShowReligionGroupAdjective('christian')|U]の臣民にこそ与えられるべきだ。"
+ iberian_culture.6.b: "そのような栄誉は、[ShowReligionGroupAdjectiveWithNoTooltip('christian')|U] 臣民にこそふさわしい。"
  iberian_culture.7.title: "市場での争い"
  iberian_culture.7.desc: "[target_location.GetName]で緊張が高まっている。[ShowReligionAdjective('sunni')]の商人と[ShowReligionAdjective('catholic')]の商人が、地元の役人やギルドから不公平な扱いを受けているとして、互いに非難し合っているのだ。[ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')]に、この争いの仲裁に入るよう要請が寄せられている。"
  iberian_culture.7.a: "正義は貫かれなければならない。"

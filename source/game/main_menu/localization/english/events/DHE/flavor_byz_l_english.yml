@@ -493,7 +493,7 @@
  flavor_byz.65.b: "We should have [target_character.GetHerHim] translate [ShowLanguageNameWithNoTooltip('latin_language')] works into [ROOT.GetCountry.GetCourtLanguage.GetNameWithNoTooltip]!"
  flavor_byz.65.b.entry: "We should have him translate [ShowLanguageNameWithNoTooltip('latin_language')] works into our court language!"
 
- byz_target_character_is_free_to_promote: "[target_character.GetName] will not cost any [legitimacy_i|e][legitimacy|e] to promote to [head_of_the_cabinet|e]"
+ byz_target_character_is_free_to_promote: "[target_character.GetName] will not cost any [political_influence_i|e][political_influence|e] to promote to [head_of_the_cabinet|e]"
 
  flavor_byz.66.title: "The Easter of Saint Demetrius"
  flavor_byz.66.entry: "$flavor_byz.66.title$"

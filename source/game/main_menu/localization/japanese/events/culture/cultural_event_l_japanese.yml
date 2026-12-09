@@ -58,3 +58,4 @@
  cultural_event.15.desc: "[scope:unifying_country.GetLongName]は[scope:merged_group.GetName]の民を一つの[scope:new_merged_culture.GetName]にまとめあげた。今、彼らの使者が目の前に立っている。彼らは、これまでの対立はさておき、[scope:new_merged_culture.GetName]の名を受け入れるよう我々に求めている。そうすれば、我々も一つの民、一つの運命を共有できるという。先祖代々受け継いできたアイデンティティを捨てるのは、決して容易なことではない。"
  cultural_event.15.a: "我々の民は[scope:new_merged_culture.GetName]となる。"
  cultural_event.15.b: "我々はこれまでどおり、我々でありつづける。"
+ cultural_event_15_assimilation_tt: "我々の[pops|e]のうち、[merged_group.GetName]文化に属する者の一部が[new_merged_culture.GetName]となる"

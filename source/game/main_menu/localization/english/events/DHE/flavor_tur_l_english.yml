@@ -1513,7 +1513,7 @@
  flavor_tur.191.a: "They will gain their rights in [ShowProvinceDefinitionNameWithNoTooltip('messenia_province')]."
  flavor_tur.191.b: "Let them rise if they want; we will simply defeat them."
  tur_all_messenian_locations_lose_control_and_gain_estate_building: "Every [location|e] in [ShowProvinceDefinitionName('messenia_province')] will lose [ShowNamedValue('control_ultimate_penalty')|-=2%] [control|e] and gain the [ShowBuildingTypeName('maniot_toll_guards')] [building|e]"
- tur_all_messenian_location_pops_lose_satisfaction: "All [pops|e] in [ShowProvinceDefinitionName('messenia_province')] will lose [ShowNamedValue('pop_satisfaction_ultimate_penalty')|-=2%] [pop_satisfaction|e]"
+ tur_all_messenian_location_pops_lose_satisfaction: "All [pops|e] in [ShowProvinceDefinitionName('messenia_province')] will lose [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e]"
 
  flavor_tur.192.title: "[ShowCultureNameWithNoTooltip('greek_culture')] Crypto-[ShowReligionGroupAdjectiveWithNoTooltip('Christian)] Population"
  flavor_tur.192.entry: "Greek Crypto-Christian Population"
@@ -1544,7 +1544,7 @@
  flavor_tur.195.desc: "The [ShowReligionAdjective('orthodox')] people of [ShowProvinceDefinitionName('thessaly_province')] have not been happy with our rule, claiming that we often ignore their religious traditions, instead imposing our ways into their land. Whilst they never revolted off that alone, the local governor there has taken it too far, demoting the popular bishop in the area. For that reason, the [GetEstateName('peasants_estate')] class has risen, demanding that we take care of this injustice."
  flavor_tur.195.a: "Let them revolt if they want; we will crush them."
  flavor_tur.195.b: "They will have their justice."
- tur_all_of_thessaly_will_join_revolt: "All [pops|e] in [ShowProvinceDefinitionName('thessaly_province')] will join the [thessaly_revolt.GetName] [rebellion|e] and will lose [ShowNamedValue('pop_satisfaction_ultimate_penalty')|-=2%] [pop_satisfaction|e]"
+ tur_all_of_thessaly_will_join_revolt: "All [pops|e] in [ShowProvinceDefinitionName('thessaly_province')] will join the [thessaly_revolt.GetName] [rebellion|e] and will lose [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e]"
  thessaly_revolt: "Thessaly Revolt"
 
  flavor_tur.196.title: "Founding of Sarajevo"
@@ -1592,7 +1592,7 @@
  flavor_tur.202.desc: "The [ShowReligionAdjective('orthodox')] people of [ShowProvinceDefinitionName('vidin_province')] have been discontent with our [ROOT.GetCountry.GetAdjective] rule over their lands. Part of that is due to the hostilities between both faiths, with the local governors trespassing on their rights as citizens of the [ROOT.GetCountry.GetFlavorRank]. They have organized themselves, sowing discontent in other places within [ShowAreaName('bulgaria_area')], wishing to gain autonomy that way. How will we respond to this problem?"
  flavor_tur.202.a: "If they wish to revolt, let us send in the army."
  flavor_tur.202.b: "Such trivial demands do not harm us; give them what they want."
- tur_all_of_vidin_will_join_revolt: "All [pops|e] in [ShowProvinceDefinitionName('vidin_province')] will join the [chiprovtsi_uprising.GetName] [revolt|e], and they will lose [ShowNamedValue('pop_satisfaction_ultimate_penalty')|-=2%] [pop_satisfaction|e]"
+ tur_all_of_vidin_will_join_revolt: "All [pops|e] in [ShowProvinceDefinitionName('vidin_province')] will join the [chiprovtsi_uprising.GetName] [revolt|e], and they will lose [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e]"
  chiprovtsi_uprising: "Chiprovtsi Uprising"
 
  flavor_tur.203.title: "[ShowReligionGroupNameWithNoTooltip('muslim')] in [ShowAreaNameWithNoTooltip('bulgaria_area')]"

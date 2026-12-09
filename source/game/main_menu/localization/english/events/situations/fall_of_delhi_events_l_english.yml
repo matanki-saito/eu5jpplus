@@ -134,4 +134,5 @@
   delhi_situation.22.a: "We must accommodate to their demands."
   delhi_situation.22.b: "Pay off their supporters."
   delhi_situation.22.c: "This is clearly beneath us."
+  delhi_situation.22.d: "The rebellion no longer threatens us."
   every_supporting_pop_gains_25_satisfaction: "Every [pop|e] that follows the [target_rebel.GetNameWithNoTooltip] will gain [ShowNamedValue('pop_satisfaction_extreme_bonus')|+=2%] [pop_satisfaction|e]. This could effectively end the [rebellion|e] depending on the [ShowModifierTypeName('pop_leave_rebels_threshold')] [modifier|e]"

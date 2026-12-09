@@ -437,3 +437,4 @@
  flavor_pol.1603.b: "[ROOT.GetCountry.GetReligion.GetGodName]が彼らを裁かれるだろう。"
  flavor_pol.1603.b.entry: "我々の神が彼らを裁かれるだろう。"
  flavor_pol.1603.a: "いい取引だった！"
+ flavor_pol.55.desc.no_enemy: "つい最近まで、[ROOT.GetCountry.GetLongName]と[POL_partner_country.GetLongName]は、地域の覇権を巡って争う二大国というありふれた関係にあった。だが今や、両国がいつ何時でも打ち破られかねない敵に四方を囲まれている状況下で、両国の結びつきはかつてなく強まっている。この状況を確固たるものとするため、[POL_partner_country.GetAdjective][POL_partner_country.GetGovernment.GetEstateName('nobles_estate')]は[POL_proposed_polish_candidate.GetName]と[POL_proposed_lithuanian_candidate.GetName]の婚姻を提案した。"

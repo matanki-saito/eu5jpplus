@@ -775,3 +775,4 @@
  cas_mercedes_enriquenas_desc: "土地や爵位の大規模な下賜を恒久的に追認することで、即位を支えた者たちの忠誠を確保する。"
  lon_principado_de_asturias: "アストゥリアス公国"
  lon_principado_de_asturias_desc: "アストゥリアス公国は、王位継承者に与えられる正式な称号であり、貴族たちに正統な継承を認めさせ、この王国最古のキリスト教王家の象徴的権威を継承者に授けるものである。"
+ consolidated_corruption_low_legitimacy_tt: "[ROOT.GetCountry.GetGovernmentPowerConcept]が#Y 100.00#!未満である（現在：[ROOT.GetCountry.GetFixedPointCurrencyValue('government_power')|Y]）"

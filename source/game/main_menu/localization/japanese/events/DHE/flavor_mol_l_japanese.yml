@@ -32,3 +32,5 @@
  flavor_mol.1004.b.entry: "彼らに背くわけにはいかない。"
  opinion_hun_moldavian_push: "モルダヴィアの後押し"
  become_moldavia_tt: "#Y $MOL$#!を形成し、[root_country.GetName]の[ShowSubjectTypeName('march')]（[subject|e]）となる"
+ flavor_mol.1000.trigger_subject: "[GetCountry('GLH').GetName]は[ShowAreaName('moldavia_area')]に[ShowCultureName('moldovan')]の[subject|e]を有しているか、そこに影響力を持っている"
+ flavor_mol.1000.trigger_no_human_subject: "[ShowAreaName('moldavia_area')]にいる[GetCountry('GLH').GetName]の[ShowCultureName('moldovan')]の[subject|e]、あるいはそこに存在する勢力がプレイヤーに支配されていない"

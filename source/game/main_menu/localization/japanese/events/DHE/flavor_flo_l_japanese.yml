@@ -250,6 +250,8 @@
  flavor_flo.62.a: "諸手を挙げて[target_character.GetNameWithNoTooltip]を歓迎しよう。"
  flavor_flo.62.a.entry: "諸手を挙げて彼を歓迎しよう。"
  flavor_flo.62.b: "ただの金持ちが政府の基盤にはなれない。"
+ flo_medici_tag_exists: "[ShowCountryNameIfActive('MEDICI')] [country|e] が存在する"
+ our_ruler_is_the_same_as_medici_tag: "[ROOT.GetCountry.GetName]の[ruler|e]が[ShowCountryNameIfActive('MEDICI')]の君主と同一である"
  flavor_flo.63.title: "[target_character.GetNameWithNoTooltip]"
  flavor_flo.63.entry: "イングランドのコンドッティエーレ、ジョン・ホークウッド"
  flavor_flo.63.desc: "[target_character.GetName]は[ShowRegionName('great_britain_region')]出身の腕利きの兵士である。主人のために戦い、多くの経験を積んだ彼は、今度は[ShowRegionName('italy_region')]の豊かな共和国に職を求めた。この「コンドッティエーレ（イタリア人傭兵）」は、わが国に尽くしたいと申し出ている。"

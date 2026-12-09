@@ -432,3 +432,7 @@
  grand_tour_events.50.c: "Visit [gt_friend.GetHerHim] and wish [gt_friend.GetHerHim] well."
  grand_tour_events.50.d: "Better not to come close, then."
 
+ grand_tour_events.51.title: "A Tour Cut Short"
+ grand_tour_events.51.desc: "A rider has found [gt_new_ruler.GetName] on the road with news that the throne has fallen vacant, and that the realm now looks to [gt_new_ruler.GetHerHim] for rule. The Grand Tour ends here, unfinished, with many of its courts unseen and many of its lessons unlearned. Still, the months abroad were not wasted: the cities, courts and people met along the way have already left their mark on the new ruler, who turns for home carrying that experience."
+ grand_tour_events.51.a: "The road home begins; what was learned will have to be enough."
+

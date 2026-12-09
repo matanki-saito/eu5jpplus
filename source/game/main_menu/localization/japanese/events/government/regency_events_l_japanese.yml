@@ -30,3 +30,7 @@
  regencies.7.desc: "ときとして、希望は予想外の場所から見出せる。摂政の座に就いて以来、[ROOT.GetCountry.GetGovernment.GetActiveRegent.GetName]は国民の要望をつねに汲み取り、卓越した統治者であることを何度も証明した。[ROOT.GetCountry.GetGovernment.GetActiveRegent.GetSheHe]がもう少し長く摂政の座にどとまれば、国に一層の繁栄が約束されるとまで囁かれている……\n\nだが、次期後継者[ROOT.GetCountry.GetGovernment.GetHeir.GetName]の成人が迫っていることを考えれば、それが実現することはない。その一方で、[ROOT.GetCountry.GetGovernment.GetHeir.GetName]の無能ぶりに多くの教師が激怒し、教育を諦めて宮廷を去っている。"
  regencies.7.a: "どうにか状況を改善しなくては……"
  regencies.7.b: "無能な後継者など珍しくもない。"
+ regencies.8.title: "摂政会議"
+ regencies.8.desc: "王位継承者はいまだ見つからず、[ROOT.GetCountry.GetFlavorRank]は聖職者である[target_character.GetName]の手に委ねられたままである。[target_character.GetHerHis]は王冠を戴くこともできず、後継者を残すこともできない。\n\n長引く摂政政治に倦んだ[ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')]は、[council_candidate.GetName]を擁立し、新たな王統を打ち立てることを提案した。"
+ regencies.8.a: "[council_candidate.GetShortNameWithNoTooltip]を戴冠させる。"
+ regencies.8.b: "王位は正統な後継者が現れるまで待たねばならない。"

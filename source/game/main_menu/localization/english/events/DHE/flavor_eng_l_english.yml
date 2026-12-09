@@ -479,7 +479,7 @@
  flavor_eng.63.b: "Have a chapel built in his honor at [windsor.GetNameWithNoTooltip] castle."
  flavor_eng.63.b.entry: "Have a chapel built in his honor at [ShowLocationNameWithNoTooltip('windsor')] castle."
  flavor_eng.63.c: "Sounds rather expensive."
- flavor_eng.63.historical_info: "Saint George's Day is the patron saint of England since the late Middle Ages. It was declared a national feast day in the eighteenth century and is tied to the cultural and historical heritage of England."
+ flavor_eng.63.historical_info: "Saint George has been the patron saint of England since the late Middle Ages. Saint George's Day was declared a national feast day in the eighteenth century and is tied to the cultural and historical heritage of England."
 
  flavor_eng.64.title: "[henry_yevele.GetNameWithNoTooltip]"
  flavor_eng.64.entry: "Henry Yevele"

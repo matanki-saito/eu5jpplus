@@ -1361,6 +1361,7 @@
  LEGEND_KEY_THREAT_HIGH: "Threatening"
  LEGEND_KEY_THREAT_MID: "Neutral"
  LEGEND_KEY_THREAT_LOW: "No Threat"
+ LEGEND_KEY_THREAT_HUMAN: "Human Player"
  
  
  NO_POSSIBLE_SOURCES_FOR_PRIVATEER: "No possible [locations|e] to raid."
@@ -2767,6 +2768,7 @@
  IO_BRIBE_EFFECT: "The following [effects|e] will happen:"
  IO_SENIOR_MEMBER: "[InternationalOrganizationsView.GetSpecialStatusCountry('senior_partner').GetNameWithFlag] is a [senior_partner|e] in [InternationalOrganizationsView.GetInternationalOrganization.GetName]"
  IO_TARGET_REQUIREMENTS: "New [members|e] cannot be invited due to:"
+ IO_JOIN_TARGET_REQUIREMENTS: "Cannot join, as [InternationalOrganizationsView.GetInternationalOrganization.GetTarget.GetName] does not meet these requirements:"
 
  PARLIAMENT_NOT_ACTIVE: "The [parliament|e] is not currently in session."
  PARLIAMENT_NO_DEBATE: "The [parliament|e] is not currently debating anything."
@@ -4294,7 +4296,7 @@
  ESTATE_EXPENSES: "Expenses from [pops|e]"
  
  FOOD_PROFIT_ENTRY_WITH_BREAKDOWN: "@province! [PROVINCE.GetName]: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|+=2$@gold!#!"
- FOOD_EXPENSE_ENTRY_BREAKDOWN: "#T $VAL|V2$ food expense due to#!\nNeeded food: $AMOUNT$\nFood Price in [Location.GetName]: x$PRICE|V4$\n[food|e] Investment: x$SLIDER|V2$\nCrown Power: x$CROWN_POWER|V2$\n$MODIFIER$\nFood Investment determines the portion of provincial food needed that will be purchased from the Markets.\nOur [estates|e] pay the share of the food bill that our Crown Power does not cover."
+ FOOD_EXPENSE_ENTRY_BREAKDOWN: "#T $VAL|V2$ food expense due to#!\nFood bought: $AMOUNT$\nFood Price in [Location.GetName]: x$PRICE|V4$\nCrown Power: x$CROWN_POWER|V2$\n$MODIFIER$\nFood bought from the Markets is determined by our [food|e] Investment.\nOur [estates|e] pay the share of the food bill that our Crown Power does not cover."
  FOOD_INCOME_ENTRY_BREAKDOWN: "#T $VAL|V2$ income from selling [food|e] due to#!\nAmount sold to [Location.GetMarket.GetName]: $AMOUNT$\nFood Price in [Location.GetName]: x$PRICE|V4$\nCrown Power: x$CROWN_POWER|V2$"
  FOOD_PROFIT_ENTRY_OVERFLOW: " and from $NUM$ other [provinces|e]: $VAL|2+=$[gold_i]"
 
@@ -6521,7 +6523,7 @@
  # Balance view
  DESIRED_SHIP: "How much [merchant_capacity|e] to assign to this trade"
  TRANSPORT_COST: "Transport cost of this operation"
- TRANSPORT_COST_SIMPLE: "#T Transport Cost #! This is the minimum distance between the markets and impact the trade capacity needed for every unit of the good"
+ TRANSPORT_COST_SIMPLE: "#T Transport Cost #! This is the minimum distance between the markets and impacts the trade capacity needed for every unit of the good"
  MOVING_GOODS_AMOUNT_SIMPLE: "#T Goods Amount #!\nAmount of [Goods.GetName] transported in this [trade]."
  ALREADY_SENDED: "This operation is already sent."
  CANNOT_INCREASE_TRADE: "Not enough [merchant_capacity|e]"
@@ -6548,6 +6550,7 @@
  MARRIAGE_FIND_NOT_CLOSE_ENOUGH_REGENCY: "@trigger_no![CHARACTER.GetName] is not a close enough relation of [TARGET_CHARACTER.GetName], the [heir|e] of [COUNTRY.GetName] during the [regency|e]."
  MARRIAGE_FIND_NOT_CLOSE_ENOUGH_NO_RULER: "@trigger_no![CHARACTER.GetName] is not a close enough relation of the ruling family of [COUNTRY.GetName]."
  MARRIAGE_FIND_NOT_ESTATE: "@trigger_no! Characters in the [ESTATE_TYPE.GetName] estate cannot marry"
+ MARRIAGE_FIND_CELIBATE_CLERGY: "@trigger_no![CHARACTER.GetName] is a member of the clergy of a [religion|e] that forbids clergy to marry"
  MARRIAGE_FIND_NO_POSSIBLE: "@trigger_no! There is simply no possible match for [CHARACTER.GetName]"
  MARRY_NOBLE_NOT_ALLOWED_GOVERNMENT: "@trigger_no! A [COUNTRY.GetGovernment.GetGovernmentType.GetName] does not marry its [ruler|e] or [heir|e] to its own nobles"
  MARRY_NOBLE_MARRIAGE_BANNED: "@trigger_no! Marriage is forbidden in [COUNTRY.GetName]"

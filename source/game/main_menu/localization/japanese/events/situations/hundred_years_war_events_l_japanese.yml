@@ -136,6 +136,7 @@
  hundred_years_war.216.a: "彼らの心変わりを歓迎しよう。"
  hundred_years_war.216.b: "わが戦列に狡猾な愚か者の居場所はない！"
  hundred_years_war.216.b.tt: "この裏切り者の頭を戦場で打ち砕こう！"
+ hundred_years_war.216.c: "戦はすでに終わっている。彼らの心変わりは、遅すぎた。"
  # Tooltips
  hundred_years_war.200.tt.a: "[GetCountry('ENG').GetGovernment.GetRuler.GetShortNameWithNoTooltip]が拒否した場合、わが国は[GetCountry('AQN').GetNameWithNoTooltip]の領有権を主張し、中核地を獲得できる。\nその結果、[GetCountry('ENG').GetNameWithNoTooltip]との戦争が近づくことになる。"
  hundred_years_war.200.tt.b: "[SCOPE.sCharacter('fugitive_robert_de_artois').GetShortNameWithNoTooltip]は我々の[ShowHeirSelectionName('salic_law')]に対抗し、[GetCharacter('eng_isabella_of_france').GetName]の血筋を根拠に[GetCountry('FRA').GetNameWithNoTooltip]の王位継承権を主張するよう[GetCountry('ENG').GetGovernment.GetRuler.GetShortNameWithNoTooltip]に勧める可能性がある！"

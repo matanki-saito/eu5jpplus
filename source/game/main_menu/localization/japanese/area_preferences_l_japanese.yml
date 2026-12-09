@@ -108,3 +108,7 @@
  avoid_american_colonization: "アメリカ大陸への注力の回避"
  avoid_african_colonization: "アフリカへの注力の回避"
  avoid_oceania_colonization: "オセアニアへの注力の回避"
+ castile_conquer_spain_secondary: "イスパニア統一に向けて邁進せよ"
+ castile_conquer_the_strait: "マリーン朝を海峡から駆逐せよ"
+ morocco_conquer_iberia_secondary: "$iberia_region$へ進撃せよ"
+ morocco_conquer_the_strait: "海峡両岸を支配する"

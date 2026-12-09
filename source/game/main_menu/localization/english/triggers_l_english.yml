@@ -268,6 +268,10 @@
 
  opinion_greater_or_equal: "[COUNTRY.GetAdjective] opinion of [TARGET_COUNTRY.GetName] is greater or equal to $NUM|V$"
  opinion_greater_than: "[COUNTRY.GetAdjective] opinion of [TARGET_COUNTRY.GetName] is greater than $NUM|V$"
+ tariffs_paid_to_greater_than: "[COUNTRY.GetName|U]'s merchants paid more than $NUM|2Y$[gold_i] in [tariffs|e] to the target country last month"
+ tariffs_paid_to_greater_or_equal: "[COUNTRY.GetName|U]'s merchants paid at least $NUM|2Y$[gold_i] in [tariffs|e] to the target country last month"
+ tariffs_paid_to_less_than: "[COUNTRY.GetName|U]'s merchants paid less than $NUM|2Y$[gold_i] in [tariffs|e] to the target country last month"
+ tariffs_paid_to_less_or_equal: "[COUNTRY.GetName|U]'s merchants paid at most $NUM|2Y$[gold_i] in [tariffs|e] to the target country last month"
  prev_opinion_of_this_greater_or_equal: "[TARGET_COUNTRY.GetAdjective] opinion of [COUNTRY.GetName] is greater or equal to $NUM|V$"
 
 

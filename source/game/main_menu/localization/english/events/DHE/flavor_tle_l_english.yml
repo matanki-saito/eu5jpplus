@@ -27,6 +27,7 @@
  zayyanid_pretenders_decision.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  zayyanid_pretenders_decision.a.entry: "$common_string_great$"
  zayyanid_prince_takes_over: "A prince of the [ShowDynastyName('zayyanid_dynasty')] [dynasty|e] takes power"
+ tle_has_no_truce_with_overlord: "Has no [truce|e] with [overlord|e]"
 
  flavor_tle.4.title: "$flavor_tle.7.title$"
  flavor_tle.4.desc: "The situation in [from_country.GetName] is becoming more and more unsustainable every day. Many of the [target_dynasty.GetName] pretenders have come out of hiding and are actively seeking support amongst the [ShowCultureName('zenati')] tribes in the area. Should we fail to appease the local estates, [target_location.GetName] could become a hotbed of popular rebellion, ending our hegemony over the [ShowRegionName('maghreb_region')]. Will [target_country.GetName] be able to weather such a storm?"

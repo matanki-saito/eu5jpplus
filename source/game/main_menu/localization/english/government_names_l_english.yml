@@ -123,8 +123,27 @@
  rank_empire_horde_ruler_suffix_female: "Khātūn"
  #
  rank_kingdom_horde: "Horde"
+ rank_kingdom_horde_ADJ: "horde"
  rank_kingdom_horde_ruler_suffix_male: "Khān"
  rank_kingdom_horde_ruler_suffix_female: "Khātūn"
+ #
+ rank_kingdom_timurid_timur: "$rank_kingdom_horde$"
+ rank_kingdom_timurid_timur_ADJ: "$rank_kingdom_horde_ADJ$"
+ rank_kingdom_timurid_timur_ruler_male: "$rank_duchy_muslim_ruler_male$"
+ rank_kingdom_timurid_timur_ruler_female: "$rank_duchy_muslim_ruler_female$"
+ rank_kingdom_timurid_successor: "$rank_kingdom_horde$"
+ rank_kingdom_timurid_successor_ADJ: "$rank_kingdom_horde_ADJ$"
+ rank_kingdom_timurid_successor_ruler_male: "$rank_kingdom_muslim_ruler_male$"
+ rank_kingdom_timurid_successor_ruler_female: "$rank_kingdom_muslim_ruler_female$"
+ #
+ rank_empire_timurid_timur: "$rank_empire$"
+ rank_empire_timurid_timur_ADJ: "$rank_empire_ADJ$"
+ rank_empire_timurid_timur_ruler_male: "$rank_duchy_muslim_ruler_male$"
+ rank_empire_timurid_timur_ruler_female: "$rank_duchy_muslim_ruler_female$"
+ rank_empire_timurid_successor: "$rank_empire$"
+ rank_empire_timurid_successor_ADJ: "$rank_empire_ADJ$"
+ rank_empire_timurid_successor_ruler_male: "Pādšāh"
+ rank_empire_timurid_successor_ruler_female: "Pādšāh"
  #
  rank_empire_union: "Union" 
  rank_empire_union_ruler_male: "President" 
@@ -692,6 +711,7 @@
  rank_duchy_celtic_irish_ruler_female: "Banríon"
  #
  rank_duchy_horde: "Horde"
+ rank_duchy_horde_ADJ: "$rank_kingdom_horde_ADJ$"
  rank_duchy_horde_ruler_suffix_male: "Noyan"
  rank_duchy_horde_ruler_suffix_female: "Noyon"
  #
@@ -824,6 +844,7 @@
  rank_county_revolutionary_ruler_female: "Countess"
  #
  rank_county_horde: "Horde"
+ rank_county_horde_ADJ: "$rank_kingdom_horde_ADJ$"
  rank_county_horde_ruler_suffix_male: "Beg"
  rank_county_horde_ruler_suffix_female: "Begum"
  #

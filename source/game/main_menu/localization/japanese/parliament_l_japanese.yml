@@ -886,7 +886,7 @@
  STATIC_MODIFIER_NAME_parl_commodity_exchange_mod: "商品取引所"
  STATIC_MODIFIER_NAME_parl_maritime_trade_mod: "海上交易振興"
  STATIC_MODIFIER_NAME_parl_trading_companies_mod: "交易会社免許"
- STATIC_MODIFIER_NAME_parl_customs_houses_mod: "税関"
+ STATIC_MODIFIER_NAME_parl_customs_houses_mod: "輸入関税の徴収"
  STATIC_MODIFIER_NAME_parl_artisan_guilds_mod: "職人ギルド認可"
  STATIC_MODIFIER_NAME_parl_trade_insurance_mod: "交易保険制度"
  STATIC_MODIFIER_NAME_parl_postal_relay_mod: "郵便中継網"

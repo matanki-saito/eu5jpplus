@@ -436,3 +436,6 @@
  REBEL_LEGEND_GROWING: "強まる脅威"
  REBEL_LEGEND_MINOR_SUPPORT: "反乱軍の支持わずか"
  REBEL_MAPMODE_NO_PRESENCE: "この領土に反乱軍は存在しない。"
+ RSI_ESTATE_POP_SATISFACTION: "[pops|e]がこの反乱に加わるのは、[ESTATE.GetNameWithNoTooltip]の[estate_satisfaction|e]（$SAT|1%$）のためではなく、自らの[pop_satisfaction|e]のためである。[pop|e]は、その[pop_satisfaction]が[location|e]の閾値を超えるまで反乱を続ける。"
+ RSI_LOCATION_ENTRY: "$BULLET$[LOCATION.GetName]：$POP|V$@population! at $SAT|1%$、$LEAVE|0%$ を超えると反乱停止"
+ RSI_MORE_LOCATIONS: "$BULLET$ $COUNT|V$ more [locations|e]"

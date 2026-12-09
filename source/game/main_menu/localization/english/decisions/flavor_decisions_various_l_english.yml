@@ -23,6 +23,7 @@
  cas_right_of_possession_decision.b: "The current situation is preferable."
  cas_right_of_possession_decision.c: "Abolish the [ShowLawNameWithNoTooltip('mesta_council_law')]!"
  cas_right_of_possession_decision.c.tt: "All [ShowGoodsNameWithNoTooltip('wool')] Locations we own in [ShowRegionName('iberia_region')] will lose the [ShowModifier('merino_wool')] Modifier permanently"
+ cas_right_of_possession_decision.c.law.tt: "The [ShowLawName('mesta_council_law')] will become permanently unavailable"
 
  cas_altered_nueva_recopilacion_decision.title: "Novísima Recopilación"
  cas_altered_nueva_recopilacion_decision.desc: "Despite the [ShowAdvanceName('enlightenment_advance')] creeping upon [ROOT.GetCountry.GetName], many of our laws have been outdated, specifically [ShowPolicyName('nueva_recopilacion_policy')]. Seeing that, [target_character.GetName] wishes to rid any traditionalist ideas, rewriting them to stray away from Roman canon law. This would help educate the masses, teaching them more than just the [ROOT.GetCountry.GetReligion.GetAdjective] faith that has been dominating our legal system."

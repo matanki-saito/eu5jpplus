@@ -98,3 +98,4 @@
  angry.peasants.test.desc: "Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum"
  angry.peasants.test.a: "だめだ、とにかく威信だ。"
  angry.peasants.test.b: "正統性"
+ TOOLTIP_DEBUG_IS_CONTENT_HIGHLIGHTED: "コンテンツ強調表示：$HIGHLIGHTED$"

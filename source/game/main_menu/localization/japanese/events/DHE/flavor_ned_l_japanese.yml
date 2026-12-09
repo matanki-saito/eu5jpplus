@@ -133,7 +133,7 @@
  flavor_ned.23.desc: "[ROOT.GetCountry.GetName]において、[ShowSocietyDirectionName('free_trade')]はもはや新しい思想ではないが、保護主義と[ShowSocietyDirectionNameWithNoTooltip('free_trade')]の議論はますます白熱してきている。この議論に加わった哲学者のひとりが[target_character.GetName]であり、わが[ROOT.GetCountry.GetFlavorRank]で海外商人を務めていた経験がある。彼はすでに新しい論説を書きはじめており、その著作によってわが国は[ShowSocietyDirectionNameWithNoTooltip('free_trade')]に傾く可能性もある。"
  flavor_ned.23.a: "彼の著作を完成させよう。自由貿易は歓迎されるべきだ。"
  flavor_ned.23.b: "彼を[ROOT.GetCountry.GetNameWithNoTooltip]から追い出せ。"
- flavor_ned.23.b.entry: "He is not allowed in our country."
+ flavor_ned.23.b.entry: "彼をわが国に入れるわけにはいかない。"
  flavor_ned_paper_industry_title: "[target_location.GetNameWithNoTooltip]の製[ShowGoodsNameWithNoTooltip('paper')]産業"
  flavor_ned.24.title: "$flavor_ned_paper_industry_title$"
  flavor_ned.24.entry: "$flavor_ned.24.title$"

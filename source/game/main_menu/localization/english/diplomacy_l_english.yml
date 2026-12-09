@@ -14,6 +14,8 @@
  PEACE_OFFER_ABANDON_HOLY_WAR: "#T Abandoning the Holy War!#!\nSigning a separate peace while the faithful still fight will turn the other members against you, and cost you [prestige|e] and [religious_influence|e]."
 
 
+ THREAT_HUMAN_COUNTRY_TITLE: "A Human Country"
+ THREAT_HUMAN_COUNTRY_DESC: "This country is controlled by a human, so there is no threat to calculate. Whatever it plans next, we would not bet on it being sensible."
  THEY_ARE_THREAT_HEADER: "#T [COUNTRY.GetNameWithNoTooltip] is a Threat#!"
  THEY_ARE_NOT_THREAT_HEADER: "#T [COUNTRY.GetNameWithNoTooltip] is NOT a [threat|e]#!"
  THREAT_DETAIL: "[TARGET_COUNTRY.GetLongName] sees a $VAL|2$ [threat|e] from [COUNTRY.GetLongName]\nDistance impact is $DIST|2%$"
@@ -1236,6 +1238,7 @@
  PEACEBETTER: "\n(This deal is better than what we can expect)"
  NO_SEPARATE_PEACE: "@trigger_no! We cannot negotiate separate peace between two junior partners in a [war|e]."
  NO_SEPARATE_PEACE_COALITION: "@trigger_no! We cannot negotiate separate peace in a [war|e] with the [CASUS_BELLI.GetName] [casus_belli|e]."
+ NO_SEPARATE_PEACE_WARGOAL_PROVINCE_OWNER: "@trigger_no! We cannot negotiate separate peace with the owner of [PROVINCE.GetName], the target of the [war|e] goal."
  PEACE_TOO_BIG: "@trigger_no! A peace offer cannot have a combined value higher than #Y 100#!."
  PEACE_TOO_SMALL_WARSCORE: "@trigger_no! To be able to demand something in a peace, we need at least $NEED|Y$ in [war_score|e]. We currently only have $CURR|Y$ versus $NAME$."
  NO_SEPARATE_PEACE_EARLY: "@trigger_no! We can not abandon our allies until $NUM|Y$ months have passed. In this [war|e], that would be $WHEN|Y$."

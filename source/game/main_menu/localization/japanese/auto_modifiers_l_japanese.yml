@@ -241,3 +241,4 @@
  AUTO_MODIFIER_DESC_heretic_ruler_penalty: "わが国の[ruler|e]は異端宗派を奉じており、国教の権威を損なっている。"
  AUTO_MODIFIER_NAME_heathen_ruler_penalty: "異教の統治者"
  AUTO_MODIFIER_DESC_heathen_ruler_penalty: "わが国の[ruler|e]は異教を奉じており、国教の権威を損なっている。"
+ AUTO_MODIFIER_NAME_cas_royal_mint_of_segovia_modifier: "セゴビア王立造幣局"

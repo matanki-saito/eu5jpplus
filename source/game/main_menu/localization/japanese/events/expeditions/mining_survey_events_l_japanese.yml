@@ -55,7 +55,7 @@
  mining_survey_events.19.b: "この地の[ShowGoodsNameWithNoTooltip('gems')]を、[ROOT.GetCountry.GetGovernment.GetAdjective]の財源として密かに保管せよ。"
  mining_survey_events.19.historical_info: "ヨーロッパの宝石採掘は、インドやビルマにある大規模な産地と比べると規模が小さかったが、ボヘミアの高地、スコットランドのケアンゴームズ、そしてピレネー山脈の一部では、ガーネット、ベリル、アメシスト、トパーズなどが採掘されていた。ラインラントのイダー＝オーバーシュタインにある宝石加工工房は、地元で採掘された宝石のカット加工の中心地となり、生産量の多い鉱床が発見されると、職人たちは何年にもわたって仕事に困らなかった。"
  mining_survey_events.20.title: "高地で採れる辰砂"
- mining_survey_events.20.desc: "A cinnabar deposit has been opened in the highlands, its bright red ore the unmistakable sign of [ShowGoodsName('mercury')] in the rock. The retort and the condenser are already being set up at a safe distance from the workings, since the fumes given off in the roasting are known to loosen teeth and addle the wits. Alchemists, assayers, and gilders will all draw on this mine for a generation to come, and a metal so scarce and so useful may command whatever price we care to name."
+ mining_survey_events.20.desc: "高地で辰砂の鉱床が開かれた。その鮮やかな赤い鉱石は、岩の中に[ShowGoodsName('mercury')]があることの紛れもない証である。焙焼で生じる煙は歯をぐらつかせ正気を失わせることで知られているため、蒸留器と凝縮器はすでに採掘場から安全な距離を置いて設置されつつある。錬金術師、試金師、鍍金師たちは今後一世代にわたってこの鉱山の恩恵を受けるだろう。これほど希少で有用な金属であれば、我々の望むどんな値でも付けられるかもしれない。"
  mining_survey_events.20.a: "鉱山を堂々と開発せよ。[ShowGoodsNameWithNoTooltip('mercury')]は戦略物資だ。"
  mining_survey_events.20.b: "密かに開発せよ。[ShowGoodsNameWithNoTooltip('mercury')]の独占は大きな力になる。"
  mining_survey_events.20.historical_info: "水銀は常温で液体になる唯一の金属であり、16世紀のアメリカ大陸で主流の銀の精錬方法になったアマルガム法に欠かせないものだった。カスティーリャのアルマデン鉱山とカルニオラのイドリヤはヨーロッパにおける2大産地で、スペイン王室はアルマデンの採掘場を王室独占事業として厳格に管理しており、産出された水銀は、海軍の護衛を受けながらガレオン船でメキシコやペルーに輸送されていた。"

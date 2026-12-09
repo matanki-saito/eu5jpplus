@@ -289,6 +289,8 @@
  flavor_flo.62.a: "We welcome [target_character.GetNameWithNoTooltip] with open arms."
  flavor_flo.62.a.entry: "We welcome him with open arms."
  flavor_flo.62.b: "A wealthy pocket is no basis for a system of government."
+ flo_medici_tag_exists: "[ShowCountryNameIfActive('MEDICI')] [country|e] Exists"
+ our_ruler_is_the_same_as_medici_tag: "The [ruler|e] of [ROOT.GetCountry.GetName] is the same as of the [ShowCountryNameIfActive('MEDICI')]"
 
  flavor_flo.63.title: "[target_character.GetNameWithNoTooltip]"
  flavor_flo.63.entry: "John Hawkwood, English Condottiere"

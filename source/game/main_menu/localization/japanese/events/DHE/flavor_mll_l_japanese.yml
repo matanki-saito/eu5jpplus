@@ -112,3 +112,4 @@
  mll_exchange_of_montpellier.b: "[ShowLocationNameWithNoTooltip('montpellier')]と引き換えに、[GetCountry('FRA').GetAdjectiveWithNoTooltip]からの独立保障を求める。"
  mll_exchange_of_montpellier.c: "[ShowLocationNameWithNoTooltip('montpellier')]は[GetCountry('MLL').GetAdjectiveWithNoTooltip]領でありつづけなければならない！"
  mll_french_support_for_montpellier_tt: "50年のあいだ、我々が起こす独立運動に対する[GetCountry('FRA').GetName]の受容度が#G +100#!される"
+ mll_a_hub_of_mediterranean_trade_location_rank_requirement_tt: "[location_rank|e]が少なくとも[ShowLocationRankName('city')]または[ShowLocationRankName('megalopolis')]である"

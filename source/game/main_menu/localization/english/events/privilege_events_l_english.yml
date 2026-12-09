@@ -12,6 +12,7 @@
  privilege_events.101.title: "Migration to [target_province.GetNameWithNoTooltip]"
  privilege_events.101.desc: "Inspired by the privileges granted out by the [migration_destination_country.GetLongName], many settlers from [scope_german_location.GetProvinceDefinition.GetName] have abandoned their families in hopes of forging a better life in [target_province.GetName]. Though such population drifts are permitted under our laws, many such migrations could lead to depletion of our population."
  privilege_events.101.a: "Is there nothing we can do?"
+ privilege_events.101.migrants_tt: "About #Y [SCOPE.GetValue('german_migration_total_people')|V0]#! [german_migrating_culture.GetName] people will leave [scope_german_location.GetName] for [target_province.GetName] over the next #Y [SCOPE.GetValue('german_migration_years')|V0]#! years."
  privilege_events.101.tt: "This [event|e] has fired due to [german_province.GetName] fulfilling:\n[ShowTriggerConditionsForScope('privilege_events_100_is_in_bad_shape', SCOPE.sProvince('german_province').GetProvince.MakeScope.Self)]"
 
  privilege_events.110.title: "A Rising New Family for the Book"

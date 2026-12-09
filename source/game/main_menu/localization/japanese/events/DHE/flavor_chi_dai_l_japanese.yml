@@ -10,7 +10,7 @@
  flavor_chi_dai.2.entry: "$flavor_chi_dai.2.title$"
  flavor_chi_dai.2.desc: "わが国の野心的な廷臣のひとりである[target_character.GetName]は、[ousted_character.GetName]と[ousted_character.GetDynasty.GetName]家に対して前例のないクーデターを敢行した。情報が確かなら、[ousted_character.GetShortNameWithNoTooltip]は[target_character.GetShortNameWithNoTooltip]により新たな首都候補地の視察に招かれた。そこで[ousted_character.GetSheHe]は反逆者に急襲されたものの、かろうじて捕縛からは逃れたという。\n\n王座を奪取した[target_character.GetNameWithNoTooltip]は、[ROOT.GetCountry.GetFlavorRank]の改革を望むとともに、国号を「$DAI_NGU$」へと改める決意を示している。その一方で、逃げ延びた[ousted_character.GetNameWithNoTooltip]の捜索はいまなお続いている。"
  flavor_chi_dai.2.a: "[target_character.GetNameWithNoTooltip]がこの国を改革してくれる！"
- flavor_chi_dai.2.a.entry: "The character will reform this country!"
+ flavor_chi_dai.2.a.entry: "この人物はこの国を改革するだろう！"
  flavor_chi_dai.2.b: "[ousted_character.GetNameWithNoTooltip]を捕らえさせるわけにはいかない。"
  flavor_chi_dai.2.b.entry: "We must ensure he escapes capture."
  flavor_chi_dai.3.title: "[target_country.GetNameWithNoTooltip]でクーデター勃発"

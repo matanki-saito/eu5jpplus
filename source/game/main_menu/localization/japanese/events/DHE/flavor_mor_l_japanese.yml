@@ -127,7 +127,7 @@
  flavor_mor.26.a.entry: "この人物がわが国を繁栄に導いてくれるだろう。"
  flavor_mor.26.b: "ライオンたちに我らが民の未来を託そう。"
  flavor_mor.27.title: "[GetCountry('TUN').GetLongNameWithNoTooltip]の正義の守護"
- flavor_mor.27.entry: "トゥンの正義の守護"
+ flavor_mor.27.entry: "$TUN$ の正当なる防衛"
  flavor_mor.27.desc: "我らが親愛なる統治者[ruler_scope.GetName]と、[ShowDynastyName('hafsid_dynasty')]王女[GetCharacter('tun_fatimah').GetName]との結婚により、ふたつの王朝のあいだに同盟が結ばれた。\n\nその同盟を無視して、1335年に卑劣な[GetCountry('TLE').GetLongName]は我々[GetCountry('TUN').GetAdjective]の同盟国に攻撃を仕掛けた。これに対し、わが国の勇敢な兵士たちは戦争の呼びかけに応じ、西方から[GetCountry('TLE').GetNameWithNoTooltip]を攻撃、そして彼らの首都[tle_capital_scope.GetName]を包囲し、撤退させた。\n\nそれから2年が経ち、[ruler_scope.GetNameWithNoTooltip]が反乱を扇動した兄弟を鎮圧するため、包囲は一時的に中断されていた。\n\nいまこそ、再び前線へと舞い戻り、[GetCountry('TLE').GetNameWithNoTooltip]の脅威を完全に討ち滅ぼす時だ。"
  flavor_mor.27.a: "武器を取れ！"
  flavor_mor.27.b: "いかなる代償を払おうとも、[GetCountry('TUN').GetNameWithNoTooltip]との誓いは守らなければならない。"
@@ -228,3 +228,4 @@
  flavor_mor.1201.desc: "[prev_country.GetName]の[target_character.GetName]が、[ShowLocationName('cordoba')]のような南部[ShowRegionName('iberia_region')]にある古き[ShowReligionGroupAdjective('muslim')]の地を奪還するために、我々に同盟の提案を送ってきた。"
  flavor_mor.1201.a: "彼らの作戦に加わろう。"
  flavor_mor.1201.b: "信用できるのだろうか？"
+ mor_granada_loses_strait_protection_tt: "[target_country.GetName]の[locations|e]はもはや「$STATIC_MODIFIER_NAME_contested_in_the_battle_for_the_strait$」の[modifier|e]の恩恵を受けなくなる"

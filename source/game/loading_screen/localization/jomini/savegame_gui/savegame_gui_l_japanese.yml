@@ -4,4 +4,4 @@
  FRONTEND_SAVE_EXIT_TEXT: "ゲームをオートセーブ #high $SAVE_NAME$#! として保存する"
  FRONTEND_END_GAME_TEXT: "ホストであるあなたがゲームを退出すると、マルチプレイヤーゲームは終了し、他のプレイヤーは共にプレイを続けられなくなります。"
  FRONTEND_LEAVE_GAME_TEXT: "あなたが退出しても、マルチプレイヤーゲームはあなたを除いて続行されます"
- OVERWRITE_SAVE_CONFIRMATION_DESC: "#T$SAVE_NAME$#!を上書きします。"
+ OVERWRITE_SAVE_CONFIRMATION_DESC: "#T $SAVE_NAME$#!を上書きします。"

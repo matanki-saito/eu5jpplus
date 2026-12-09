@@ -423,7 +423,7 @@
  flavor_byz.65.a.entry: "彼を我らが宰相とせねば！"
  flavor_byz.65.b: "[target_character.GetHerHim]に[ShowLanguageNameWithNoTooltip('latin_language')]の著作を[ROOT.GetCountry.GetCourtLanguage.GetNameWithNoTooltip]へ翻訳させるべきだ！"
  flavor_byz.65.b.entry: "彼に[ShowLanguageNameWithNoTooltip('latin_language')]の著作を宮廷言語へ翻訳させるべきだ！"
- byz_target_character_is_free_to_promote: "[target_character.GetName]を[head_of_the_cabinet|e]に任命する際は[legitimacy_i|e][legitimacy|e]を消費しない"
+ byz_target_character_is_free_to_promote: "[target_character.GetName]を[head_of_the_cabinet|e]に昇進させるのに[political_influence_i|e][political_influence|e]は一切かからない"
  flavor_byz.66.title: "聖デメトリオスの復活祭"
  flavor_byz.66.entry: "$flavor_byz.66.title$"
  flavor_byz.66.desc: "[target_location.GetName]の[ShowPopTypeName('burghers')]は、聖デメトリオスに捧げる今年の市の準備を始めている。この古くから続く年中行事は、すでに多くの市民や異邦人を引き寄せており、[ROOT.GetCountry.GetAdjective]の信仰心を世に示す盛大な催しとなっている。我々もまた、この古き伝統を支えるために手を貸し、今年の祝祭が幾世紀にもわたって語り継がれるものとなるよう尽くすことができるだろう。"

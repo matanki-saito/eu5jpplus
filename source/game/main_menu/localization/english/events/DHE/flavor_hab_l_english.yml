@@ -1092,15 +1092,18 @@
  flavor_hab.2401.title: "An [GetCountry('HAB').GetAdjectiveWithNoTooltip] Overture"
  flavor_hab.2401.desc: "A surprising proposal has arrived from the [GetCountry('HAB').GetAdjective] [ROOT.GetCountry.GetGovernment.GetCourtTitle]: a marriage between [austrian_ruler.GetName] and [target_princess.GetName], a daughter of [bohemian_ruler.GetName]. The Austrians speak of reconciliation, proposing that such a union would restore peace and stability between our realms after years of mistrust. However, many at our [ROOT.GetCountry.GetGovernment.GetCourtTitle] suspect their true aim is to regain influence over [ROOT.GetCountry.GetName], potentially even laying the groundwork for their dynastic ambitions. Supporters of the proposal argue that a strong alliance with [GetCountry('HAB').GetNameWithNoTooltip] could shield [ROOT.GetCountry.GetNameWithNoTooltip] from outside threats, while detractors warn that it could lead to [GetCountry('HAB').GetAdjectiveWithNoTooltip] domination of our realm."
  flavor_hab.2401.a: "This marriage could serve our interests."
+ flavor_hab.2401.a.contingency_tt: "The marriage and diplomatic benefits will only occur if both prospective spouses remain eligible when the marriage is arranged."
  flavor_hab.2401.b: "We cannot trust their intentions."
  
  flavor_hab.2402.title: "[GetCountry('BOH').GetNameWithNoTooltip] Accepts Our Proposal"
- flavor_hab.2402.entry: "Positive Response"
- flavor_hab.2402.desc: "The [GetCountry('BOH').GetAdjective] [GetCountry('BOH').GetGovernment.GetCourtTitle] has accepted our proposal for a marriage alliance, uniting [austrian_ruler.GetName] with [target_princess.GetName]. The marriage has sparked hope that [ROOT.GetCountry.GetAdjective] influence may one day be restored in [GetCountry('BOH').GetNameWithNoTooltip], perhaps even leading to our dynasty reclaiming the throne. For now, this union is a step toward peace and mutual prosperity between our realms."
+ flavor_hab.2402.entry: "Bohemia Accepts Our Proposal"
+ flavor_hab.2402.valid.desc: "The [GetCountry('BOH').GetAdjective] [GetCountry('BOH').GetGovernment.GetCourtTitle] has accepted our proposal for a dynastic marriage. The planned union between [austrian_ruler.GetName] and a[target_princess.GetName] can now be solemnized, promising closer ties between our two realms and renewed [ROOT.GetCountry.GetAdjective] influence in [GetCountry('BOH').GetNameWithNoTooltip]."
+ flavor_hab.2402.failed.desc: "Although the [GetCountry('BOH').GetAdjective] [GetCountry('BOH').GetGovernment.GetCourtTitle] previously agreed to our marriage proposal, the arrangement can no longer proceed. One of the prospective spouses is no longer available, or some other impediment stands in the way of their union. Our hopes of bringing the two sides together through marriage have fallen apart."
  flavor_hab.2402.a: "A momentous occasion!"
+ flavor_hab.2402.b: "The marriage can no longer take place."
  
  flavor_hab.2403.title: "[GetCountry('BOH').GetNameWithNoTooltip] Rejects Our Proposal"
- flavor_hab.2403.entry: "Negative Response"
+ flavor_hab.2403.entry: "Bohemia Rejects Our Proposal"
  flavor_hab.2403.desc: "The [GetCountry('BOH').GetAdjective] [GetCountry('BOH').GetGovernment.GetCourtTitle] has rejected our marriage proposal, claiming it is unnecessary and inappropriate at this time. Some suspect this decision was influenced by distrust toward [ROOT.GetCountry.GetName], as many in [GetCountry('BOH').GetNameWithNoTooltip] remain wary of our dynastic ambitions."
  flavor_hab.2403.a: "We must accept this disappointment."
  

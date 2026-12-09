@@ -28,3 +28,4 @@
  flavor_iberian_union.7.a: "この侮辱、ただでは済ませぬ。"
  iu_marriage_may_form_union_tt: "[union|e]が成立する可能性がある"
  iu_spurned_will_be_displeased_tt: "この縁談で選ばれなかった[iu_spurned.GetName]は不満を抱くかもしれない"
+ iu_wedding_declined_cooldown_tt: "当面の間、同様の婚姻縁組を求めることはない"

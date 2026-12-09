@@ -1034,7 +1034,7 @@
  STATIC_MODIFIER_NAME_parl_commodity_exchange_mod: "Commodity Exchange"
  STATIC_MODIFIER_NAME_parl_maritime_trade_mod: "Maritime Trade Promotion"
  STATIC_MODIFIER_NAME_parl_trading_companies_mod: "Trading Company License"
- STATIC_MODIFIER_NAME_parl_customs_houses_mod: "Customs Houses"
+ STATIC_MODIFIER_NAME_parl_customs_houses_mod: "Import Duty Enforcement"
  STATIC_MODIFIER_NAME_parl_artisan_guilds_mod: "Artisan Guilds Charter"
  STATIC_MODIFIER_NAME_parl_trade_insurance_mod: "Trade Insurance Scheme"
  STATIC_MODIFIER_NAME_parl_postal_relay_mod: "Postal Relay Network"

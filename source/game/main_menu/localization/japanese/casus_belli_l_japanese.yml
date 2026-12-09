@@ -238,3 +238,5 @@
  RECOVER_DEFAULTED_DEBT_WAR_NAME: "[SCOPE.sCountry('defender').GetName]の債務不履行をめぐる戦争"
  JURCHEN_UNIFICATION_WAR_NAME: "女真統一戦争"
  cb_secure_italy_PROV: "[PROVINCE.GetName]に対する$cb_secure_italy$"
+ cb_tariff_dispute: "関税紛争"
+ cb_tariff_dispute_desc: "彼らの [tariffs|e] が我が商人たちを苦しめている。彼らの [markets|e] を通じて我が商品を自由に流通させてみせよう。"

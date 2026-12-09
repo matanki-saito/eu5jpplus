@@ -1414,7 +1414,7 @@
  settle_the_frontier_action_progress: "[SCOPE.sCountry('actor').GetGovernment.GetCabinetActionImplementationProgress('settle_the_frontier')|2%]"
  settle_the_frontier_action_progress_wordier: "Settling will be finished in [SCOPE.sCountry('actor').GetGovernment.GetCabinetActionImplementationDate('settle_the_frontier')]"
  settle_the_frontier_action_progress_long_wordier: "@province_integration_speed! [SCOPE.sCountry('actor').GetGovernment.GetCabinetActionImplementationDate('settle_the_frontier')]"
- settle_the_frontier_action_progress_tooltip: "Settling progress of [SCOPE.sProvinceDefinition('target').GetName]: [SCOPE.sCountry('actor').GetGovernment.GetCabinetActionImplementationProgress('settle_the_frontier')|2%]\n#Y $settler_character_truthfulness$#! of [SCOPE.sCharacter('recipient').GetName]: [SCOPE.sCharacter('recipient').MakeScope.GetVariable('settling_no_mans_land_var').GetValue|+=0]"
+ settle_the_frontier_action_progress_tooltip: "Settling progress of [SCOPE.sProvinceDefinition('target').GetName]: [SCOPE.sCountry('actor').GetGovernment.GetCabinetActionImplementationProgress('settle_the_frontier')|2%]\n#Y $settler_character_truthfulness$#! of [SCOPE.sCharacter('recipient').GetName]: [SCOPE.sCharacter('recipient').MakeScope.GetVariable('settler_character_truthfulness').GetValue|+=0]"
  settle_the_frontier_character_specific_tt: "[SCOPE.sCharacter('recipient').GetName] gets sent to [SCOPE.sProvinceDefinition('target').GetName] in order to settle the unclaimed land"
  settle_the_frontier_specific_tt: "We enable [events|e] for the period of the next #Y 10 years#! which describe the process of settling [SCOPE.sProvinceDefinition('target').GetName]"
  settle_the_frontier_ct: "Is NOT in the process of being #Y settled#! already"

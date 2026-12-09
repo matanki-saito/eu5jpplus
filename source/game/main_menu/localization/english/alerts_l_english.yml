@@ -121,6 +121,8 @@
  ALERT_CAN_POTENTIALLY_BE_TARGET_OF_IO_ENTRY: "We are close to being able to be targeted in a [INTERNATIONAL_ORGANIZATION_TYPE.GetName]."
  ALERT_TARGET_OF_CRUSADE_IN_PREPARATION: "A crusade is being prepared against us"
  ALERT_TARGET_OF_CRUSADE_IN_PREPARATION_ENTRY: "The [INTERNATIONAL_ORGANIZATION.GetName] is being prepared against us.\nPreparation: $VAL|0$%\nWar will be declared once preparation reaches 100%."
+ ALERT_TARGET_OF_CRUSADE_IN_PREPARATION_SUBJECT: "A crusade is being prepared against our [subject|e] $SUBJECT$"
+ ALERT_TARGET_OF_CRUSADE_IN_PREPARATION_SUBJECT_ENTRY: "The [INTERNATIONAL_ORGANIZATION.GetName] is being prepared against our [subject|e] $SUBJECT$.\nPreparation: $VAL|0$%\nWar will be declared once preparation reaches 100%."
  ALERT_SUBJECT_TARGET_OF_CRUSADE_IN_PREPARATION: "A crusade is being prepared against our overlord"
  ALERT_SUBJECT_TARGET_OF_CRUSADE_IN_PREPARATION_ENTRY: "The [INTERNATIONAL_ORGANIZATION.GetName] is being prepared against our [overlord|e] $OVERLORD$.\nWe will be dragged into the war as their [subject|e].\nPreparation: $VAL|0$%\nWar will be declared once preparation reaches 100%."
  ALERT_CAN_JOIN_TARGETTED_IO: "We can join an International Organization"

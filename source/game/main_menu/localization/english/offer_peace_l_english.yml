@@ -81,6 +81,8 @@
  peace_humiliate_desc: "Through war and forceful means, we will assert our dominance against our rivals. Our superiority shall be clear and plain to see through this peace treaty."
  peace_humiliate_entry: "Humiliate [TARGET_COUNTRY.GetNameWithFlag]"
  peace_humiliate_entry_short: "Humiliate [TARGET_COUNTRY.GetNameWithFlagWithNoTooltip]"
+ peace_humiliate_gain_political_influence_tt: "gain [political_influence|e] based on relative economic strength"
+ peace_humiliate_lose_political_influence_tt: "lose [political_influence|e] based on relative economic strength"
  #
  claim_french_throne: "Union with [GetCountry('FRA').GetNameWithNoTooltip]"
  claim_french_throne_entry: "Claim the Throne of [GetCountry('FRA').GetNameWithNoTooltip]"

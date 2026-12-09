@@ -37,7 +37,7 @@
  succession.5.title.new_ruler_son: "The Ascension of [new_ruler_son.GetNameWithNoTooltip]"
  succession.5.title.new_ruler_regent: "[new_ruler_regent.GetNameWithNoTooltip] usurps the Throne"
  succession.5.title.no_ruler: "The Succession of [ROOT.GetCountry.GetNameWithNoTooltip]"
- succession.5.desc.new_ruler_son: "At long last, [new_ruler_son.GetName], [new_ruler_son.GetDaugtherSon] of [old_ruler.GetName], has reached adulthood, and is eligible to take the throne of [ROOT.GetCountry.GetName]. As [new_ruler_son.GetHerHis] first act, the threats to [new_ruler_son.GetHerHis] ascension to the throne are to be terminated while [new_ruler_son.GetHerHis] majesty consolidates the power in [ROOT.GetCountry.GetCapital.GetName]."
+ succession.5.desc.new_ruler_son: "At long last, [new_ruler_son.GetName], [new_ruler_son.GetDaughterSon] of [old_ruler.GetName], has reached adulthood, and is eligible to take the throne of [ROOT.GetCountry.GetName]. As [new_ruler_son.GetHerHis] first act, the threats to [new_ruler_son.GetHerHis] ascension to the throne are to be terminated while [new_ruler_son.GetHerHis] majesty consolidates the power in [ROOT.GetCountry.GetCapital.GetName]."
  succession.5.desc.new_ruler_regent: "$succession.4.desc.default$\n\n[new_ruler_regent.GetName] from the [new_ruler_regent.GetDynasty.GetName] dynasty has ascended from the [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] as the most influential and powerful between them, reining in any disgruntled factions and avoiding the fall of the country into chaos."
  succession.5.desc.no_ruler: "$succession.4.desc.default$"
  succession.5.a: "[new_ruler_son.GetDynasty.GetNameWithNoTooltip] shall prevail!"

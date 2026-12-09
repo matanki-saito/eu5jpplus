@@ -21,6 +21,7 @@
  zayyanid_pretenders_decision.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  zayyanid_pretenders_decision.a.entry: "$common_string_great$"
  zayyanid_prince_takes_over: "[ShowDynastyName('zayyanid_dynasty')]家の王子が権力を握る"
+ tle_has_no_truce_with_overlord: "[overlord|e] との [truce|e] がない"
  flavor_tle.4.title: "$flavor_tle.7.title$"
  flavor_tle.4.desc: "[from_country.GetName]の情勢は、日に日に持続不可能なものとなっている。影を潜めていた[target_dynasty.GetName]の僭称者の多くが、地域の[ShowCultureName('zenati')]族の支持を精力的に集めている。地域の諸階級をなだめることに失敗すれば[target_location.GetName]が民衆反乱の温床になり、[ShowRegionName('maghreb_region')]における我らの覇権が終焉を迎えかねない。[target_country.GetName]はこの嵐を乗り切ることができるのだろうか？"
  flavor_tle.4.a: "警告に耳を貸さねばならない。"

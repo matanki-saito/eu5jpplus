@@ -66,6 +66,7 @@
     #North Africa
  egypt_region: "Egypt"
  maghreb_region: "Maghreb"
+ maghreb_region_ADJ: "Maghrebi"
     #South Africa
  southern_africa_region: "Southern Africa"
  zimbabwe_region: "Zimbabwe"

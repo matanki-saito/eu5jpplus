@@ -205,7 +205,7 @@
  rise_of_the_szlachta: "$nobles_estate_szlachta$の台頭"
  rise_of_the_szlachta_desc: "我々は$nobles_estate_szlachta$の権力欲の強さをよく知っている。力が増大するにつれて、より多くの特権を求める彼らの声が宮廷にあふれ返るのだ。飢えた$nobles_estate_szlachta$どものこうした政治的駆け引きは、さながら獲物を狙うジャングルの獣のようであり、いずれ必ず我々の権威に咬みつくことだろう！"
  rise_of_the_szlachta_crown_triumphant: "王の勝利"
- rise_of_the_szlachta_crown_triumphant_desc: "我が国の[crown_power|e]に応じて、#Y$STATIC_MODIFIER_NAME_pol_supremacy_over_the_nobles_modifier$#!を20年間付与します。$nobles_estate_szlachta$が保有する[estate_privilege|e]を最大3つ剥奪し、我が国の[stability|e]を大きく高めます。"
+ rise_of_the_szlachta_crown_triumphant_desc: "我が国の[crown_power|e]に応じて、#Y $STATIC_MODIFIER_NAME_pol_supremacy_over_the_nobles_modifier$#!を20年間付与します。$nobles_estate_szlachta$が保有する[estate_privilege|e]を最大3つ剥奪し、我が国の[stability|e]を大きく高めます。"
  rise_of_the_szlachta_nobles_ascendant: "台頭する貴族たち"
  rise_of_the_szlachta_nobles_ascendant_desc: "我が国の主要な[government_reform|e]を[ShowGovernmentReformName('rule_of_the_sejm')]に置き換え、まだ[ShowGovernmentTypeName('monarchy')]でなければそれに移行させます。$nobles_estate_szlachta$は[ShowEstatePrivilegeName('golden_liberty')]を得て、以後我が国の王位は[ShowHeirSelectionName('elective_succession')]によって継承されます。"
  rise_of_the_szlachta_burghers_empowered: "力を得た市民"

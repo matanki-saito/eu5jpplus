@@ -39,7 +39,7 @@
  hre.900.desc.default: "The electors have decided to maintain their faith in us, and the Imperial Crown remains in [GetUniqueInternationalOrganization('hre').GetLeaderCountry.GetName]. As our country strengthens its grip on the Imperial Crown and the Princes begin to see us as the natural holders, our authority within the [GetUniqueInternationalOrganization('hre').GetName] increases."
  hre.900.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
 
- hre.imperial_authority_change.tt: "The [GetUniqueInternationalOrganization('hre').GetName] gets [ROOT.GetVariable('imperial_authority_change').GetValue|+2] #Y $imperial_authority$#!"
+ hre.imperial_authority_change.tt: "The [GetUniqueInternationalOrganization('hre').GetName] gets [SCOPE.GetValue('imperial_authority_change')|+2] #Y $imperial_authority$#!"
  hre.imperial_authority_change_action.tt: "The [GetUniqueInternationalOrganization('hre').GetName] gets $VALUE|+2$ #Y $imperial_authority$#!"
 
  hre.901.title: "A Prince Restored"

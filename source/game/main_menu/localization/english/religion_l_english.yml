@@ -63,7 +63,7 @@
  canonize_desc: "[canonize|e] a [character|e], declaring them a saint and conferring extra benefits on our country scaled by how able they were when alive."
  canonize_select_character: "Select [character|e] to [canonize|e]"
  propose_canonization: "Propose Canonization"
- propose_canonization_desc: "We may put forward a [character|e] of exceptional piety for [GetCountry('PAP').GetName] to judge."
+ propose_canonization_desc: "We may put forward a [character|e] of exceptional piety for [GetCountry('PAP').GetName] to judge.\n\nThe [character] must be dead, must follow our [religion|e], must not yet be a [saint|e], and must have been [ShowTraitName('pious')], [ShowTraitName('devout')], [ShowTraitName('theologian')], or [ShowTraitName('zealot')]."
  CONVERT_RELIGION_NEVER_FROM_GROUP: "@trigger_no![RELIGION.GetName] belongs to another [religion_group|e], and we can only convert to those of the same group."
  CONVERT_RELIGION_NEVER: "@trigger_no![COUNTRY.GetName] can never change religion, as they are an important country for [COUNTRY.GetReligion.GetName]."
  CONVERT_RELIGION_TT: "Converting to [RELIGION.GetName] and making it our official [religion|e] will cost $COST$."

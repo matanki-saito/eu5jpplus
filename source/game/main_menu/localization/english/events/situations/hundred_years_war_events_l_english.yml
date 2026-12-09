@@ -170,6 +170,7 @@
  hundred_years_war.216.a: "We welcome their change of heart."
  hundred_years_war.216.b: "Our ranks have no place for scheming fools!"
  hundred_years_war.216.b.tt: "We will crush their traitorous skulls on the battlefield!"
+ hundred_years_war.216.c: "The war is already over. Their change of heart comes too late."
  
  # Tooltips
  hundred_years_war.200.tt.a: "Should [GetCountry('ENG').GetGovernment.GetRuler.GetShortNameWithNoTooltip] refuse, we can assert our claim to [GetCountry('AQN').GetNameWithNoTooltip], granting us Cores.\nThis will draw us closer with war against [GetCountry('ENG').GetNameWithNoTooltip]!"

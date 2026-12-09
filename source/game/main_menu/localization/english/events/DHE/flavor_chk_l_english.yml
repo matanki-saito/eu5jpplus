@@ -43,7 +43,7 @@ flavor_chk.7.title: "Worsening Food Conditions"
 flavor_chk.7.desc: "Though [ShowLocationName('cahokia')] has maintained a relatively sizable population, recent shifts in agricultural yields have steadily led to a decrease in the overall food production, along with some crops such as [ShowGoodsName('maize')] becoming too prevalent, leading to a decline of the nutritional health of the populace. Such shifts have led to a noticeable decline in the health of the populace, along with the starvation of others.\n\nMany of the populace have urged [our_ruler.GetName] to dispatch warbands to venture into the wilds to raid other tribes for food, although such actions would undoubtedly bring repercussions."
 flavor_chk.7.a: "Dispatch the warbands to raid nearby tribes for food."
 flavor_chk.7.b: "This food scarcity will blow over by next season."
-chk_stealing_of_foods: "Stolen Food Supply"
+chk_warbands_demand: "Warbands Demands"
 
 flavor_chk.8.title: "Neglect of the Woodlands Rivers"
  flavor_chk.8.entry: "$flavor_chk.8.title$"
@@ -61,7 +61,7 @@ flavor_chk.10.title: "Reintroduction of Nixtamalized [ShowGoodsNameWithNoTooltip
  flavor_chk.10.entry: "Resurrection of Nixtamalized Maize"
 flavor_chk.10.desc: "Despite some initial resistance from the population of [ShowLocationName('cahokia')], the reintroduction of nixtamalized [ShowGoodsName('maize')] has proven to be quite successful, with growing signs of improved health across the populace. However, some within the populace have also expressed resentment, as the process has led to a noticeable decrease in the amount of available [ShowGoodsNameWithNoTooltip('maize')]."
 flavor_chk.10.a: "This should hopefully lead to a reinvigorated population."
-chk_nixtamalized_maize_demand: "Nixtamalized Maize"
+chk_demand_for_nixtamalization: "Nixtamalization Demand"
 
 flavor_chk.11.title: "Renewed Rejection of Nixtamalized [ShowGoodsNameWithNoTooltip('maize')]"
  flavor_chk.11.entry: "Renewed Rejection of Nixtamalized Maize"
@@ -97,7 +97,7 @@ flavor_chk.23.title: "Reemergence of [ROOT.GetCountry.GetAdjectiveWithNoTooltip]
  flavor_chk.23.entry: "$flavor_chk.23.title$"
 flavor_chk.23.desc: "Though recent generations saw the growing decline of [ShowLocationName('cahokia')] as the main hub of trade throughout the Eastern Woodlands, in recent times that decline has shifted to a gradual resurgence. Through the efforts of [our_ruler.GetName], [ShowLocationNameWithNoTooltip('cahokia')] with its resurging population and infrastructure projects, has attracted peoples from varying distant tribes to once again return to [ShowLocationNameWithNoTooltip('cahokia')] to engage in regional trade."
 flavor_chk.23.a: "[ShowLocationNameWithNoTooltip('cahokia')] once again sits as a major center of trade!"
-chk_center_of_trade: "Regional Center of Trade"
+chk_demand_of_new_traders: "Regional Center of Trade"
 
 flavor_chk.24.title: "A New [ROOT.GetCountry.GetAdjectiveWithNoTooltip] Golden Age"
  flavor_chk.24.entry: "$flavor_chk.24.title$"

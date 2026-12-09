@@ -141,8 +141,12 @@
  relic_expedition_events.11.a: "The spades strike something. Just where the scholar said."
  relic_expedition_events.11.b: "Nothing but earth and rubble. The site was emptied."
 
+ relic_expedition_events.expedition_gone: "The expedition is over. Nothing more can be done."
+ relic_expedition_events.expedition_gone_tt: "The expedition has already ended"
  relic_expedition_events.clues_up_1_tt: "The trail grows warmer (#G +1#! Clues)"
  relic_expedition_events.clues_down_1_tt: "The trail grows colder (#R -1#! Clues)"
+ relic_expedition_events.theft_chance_62_tt: "An accomplice improves the odds of the theft succeeding (#G 62%#! chance)"
+ relic_expedition_events.theft_chance_50_tt: "Without an accomplice the theft is a gamble (#Y 50%#! chance)"
  relic_expedition_events.retinue_up_10_tt: "The expedition's retinue grows (#G +10#! Retinue)"
  relic_expedition_events.retinue_down_5_tt: "The expedition's retinue is diminished (#R -5#! Retinue)"
  relic_expedition_events.retinue_down_8_tt: "The expedition's retinue is diminished (#R -8#! Retinue)"
